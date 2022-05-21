@@ -28,14 +28,24 @@ Esta ruta devuelve todas las fuentes que se encuentran disponibles en el dataset
 
 Para ver el codigo de esta ruta, accede al controlador haciendo click [aquí](https://github.com/SergioGallego/opendata_sgallego/blob/main/FontsSergioApi/app/Http/Controllers/FontController.php)
 
-<table>
-  <tr>
-    <td>Petición<td>
-  <tr>
-  <tr>
-    <td>GET /api/fonts/<td>
-  <tr>
-</table>
+<table role="table">
+<tbody><tr><th colspan="3">
+Peticion
+</th></tr>
+<tr><th colspan="3">
+GET /api/fonts/
+</th></tr>
+<tr>
+<th>
+Param
+</th>
+<th>
+Values
+</th>
+<th>
+Description
+</th>
+</tbody></table>
 
 
 
