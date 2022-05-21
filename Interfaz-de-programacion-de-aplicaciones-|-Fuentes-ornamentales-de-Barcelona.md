@@ -124,4 +124,132 @@ Longitud de la fuente
 </tr>
 </tbody></table>
 
+<hr>
+
+<hr>
+
+## Download
+
+### /api/fonts/download/{id}
+
+En esta ruta podrás no solo acceder a la información de una fuente en concreto a partir de su id, si no que además podrás descargar dicha informacion en formato JSON accediendo desde el navegador.
+
+Para ver el codigo de esta ruta, accede al controlador haciendo click [aquí]
+
+<table role="table">
+<tbody><tr><th colspan="3">
+Petición
+</th></tr>
+<tr><th colspan="3">
+GET /api/fonts/download/{id}
+</th></tr>
+<tr>
+<th>
+Param
+</th>
+<th>
+Values
+</th>
+<th>
+Descripcion
+</th>
+</tr>
+<tr>
+<td>
+id
+</td>
+<td>
+integer
+</td>
+<td>
+Identificador de la fuente
+</td>
+</tr>
+</tbody></table>
+
+<table role="table">
+<tbody><tr><th colspan="3">
+Respuesta : JSON
+</th></tr>
+<tr><th colspan="3">
+GET /api/fonts/
+</th></tr>
+<tr>
+<th>
+Param
+</th>
+<th>
+Values
+</th>
+<th>
+Descripcion
+</th>
+</tr>
+<tr>
+<td>
+NOM
+</td>
+<td>
+string
+</td>
+<td>
+Nombre de la fuente
+</td>
+</tr>
+<tr>
+<td>
+ADREÇA
+</td>
+<td>
+string
+</td>
+<td>
+Direccion de la fuente
+</td>
+</tr>
+<tr>
+<td>
+X_ETRS89
+</td>
+<td>
+decimal
+</td>
+<td>
+Coordenadas X de la fuente
+</td>
+</tr>
+<tr>
+<td>
+Y_ETRS89
+</td>
+<td>
+decimal
+</td>
+<td>
+Coordenadas Y de la fuente
+</td>
+</tr>
+<tr>
+<td>
+LATITUD
+</td>
+<td>
+decimal
+</td>
+<td>
+Latitud de la fuente
+</td>
+</tr>
+<tr>
+<td>
+LONGITUD
+</td>
+<td>
+decimal
+</td>
+<td>
+Longitud de la fuente
+</td>
+</tr>
+</tbody></table>
 
