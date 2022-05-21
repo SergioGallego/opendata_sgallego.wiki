@@ -126,8 +126,6 @@ Longitud de la fuente
 
 <hr>
 
-<hr>
-
 ## Download
 
 ### /api/fonts/download/{id}
@@ -253,3 +251,72 @@ Longitud de la fuente
 </tr>
 </tbody></table>
 
+## Show
+
+### /api/fonts/show/{x}
+
+En esta ruta podrás encontrar el nombre de una fuente en concreto a partir de sus coordenadas. Similar a la primera ruta, esta basa su búsqueda en otro campo diferente a la id y solo devuelve un campo en concreto y no todos los datos de la fuente.
+
+Para ver el codigo de esta ruta, accede al controlador haciendo click [aquí]
+
+<table role="table">
+<tbody><tr><th colspan="3">
+Petición
+</th></tr>
+<tr><th colspan="3">
+GET /api/fonts/show/{x}
+</th></tr>
+<tr>
+<th>
+Param
+</th>
+<th>
+Values
+</th>
+<th>
+Descripcion
+</th>
+</tr>
+<tr>
+<td>
+x
+</td>
+<td>
+decimal
+</td>
+<td>
+Coordenada X de la fuente
+</td>
+</tr>
+</tbody></table>
+
+<table role="table">
+<tbody><tr><th colspan="3">
+Respuesta : JSOn
+</th></tr>
+<tr><th colspan="3">
+GET /api/fonts/show/{x}
+</th></tr>
+<tr>
+<th>
+Param
+</th>
+<th>
+Values
+</th>
+<th>
+Descripcion
+</th>
+</tr>
+<tr>
+<td>
+NOM
+</td>
+<td>
+string
+</td>
+<td>
+Nombre de la fuente
+</td>
+</tr>
+</tbody></table>
