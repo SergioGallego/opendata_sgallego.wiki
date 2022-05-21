@@ -36,15 +36,6 @@ Peticion
 GET /api/fonts/
 </th></tr>
 <tr>
-<th>
-Param
-</th>
-<th>
-Values
-</th>
-<th>
-Description
-</th>
 </tbody></table>
 
 
