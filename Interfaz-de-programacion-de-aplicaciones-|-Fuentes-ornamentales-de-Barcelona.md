@@ -64,7 +64,7 @@ NOM
 string
 </td>
 <td>
-Nombre de la fuente
+Nombre de las fuentes
 </td>
 </tr>
 <tr>
@@ -75,7 +75,7 @@ ADREÇA
 string
 </td>
 <td>
-Direccion de la fuente
+Direccion de las fuentes
 </td>
 </tr>
 <tr>
@@ -86,7 +86,7 @@ X_ETRS89
 decimal
 </td>
 <td>
-Coordenadas X de la fuente
+Coordenadas X de las fuentes
 </td>
 </tr>
 <tr>
@@ -97,7 +97,7 @@ Y_ETRS89
 decimal
 </td>
 <td>
-Coordenadas Y de la fuente
+Coordenadas Y de las fuentes
 </td>
 </tr>
 <tr>
@@ -108,7 +108,7 @@ LATITUD
 decimal
 </td>
 <td>
-Latitud de la fuente
+Latitud de las fuentes
 </td>
 </tr>
 <tr>
@@ -119,7 +119,7 @@ LONGITUD
 decimal
 </td>
 <td>
-Longitud de la fuente
+Longitud de las fuentes
 </td>
 </tr>
 </tbody></table>
