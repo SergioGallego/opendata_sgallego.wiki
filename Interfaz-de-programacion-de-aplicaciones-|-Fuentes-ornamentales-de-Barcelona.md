@@ -1,4 +1,4 @@
-<h1> General </h1>
+<h2> General </h2>
 
 En esta API encontraras lo necesario para la gestion de datos de las fuentes ornamentales de Barcelona, las cuales incluyen su ubicaion, latitud y longitud. A continuación un pequeño resumen de lo que podras hacer con esa interfaz:
 
