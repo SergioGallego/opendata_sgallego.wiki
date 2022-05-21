@@ -251,6 +251,8 @@ Longitud de la fuente
 </tr>
 </tbody></table>
 
+<hr>
+
 ## Show
 
 ### /api/fonts/show/{x}
