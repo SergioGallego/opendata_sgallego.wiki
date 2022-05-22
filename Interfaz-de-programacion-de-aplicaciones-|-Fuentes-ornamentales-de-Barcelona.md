@@ -132,7 +132,7 @@ Longitud de las fuentes
 
 En esta ruta podrás no solo acceder a la información de una fuente en concreto a partir de su id, si no que además podrás descargar dicha informacion en formato JSON accediendo desde el navegador.
 
-Para ver el codigo de esta ruta, accede al controlador haciendo click [aquí]
+Para ver el codigo de esta ruta, accede al controlador haciendo click  [aquí](https://github.com/SergioGallego/opendata_sgallego/blob/main/FontsSergioApi/app/Http/Controllers/FontController.php)
 
 <table role="table">
 <tbody><tr><th colspan="3">
@@ -259,7 +259,7 @@ Longitud de la fuente
 
 En esta ruta podrás encontrar el nombre de una fuente en concreto a partir de sus coordenadas. Similar a la primera ruta, esta basa su búsqueda en otro campo diferente a la id y solo devuelve un campo en concreto y no todos los datos de la fuente.
 
-Para ver el codigo de esta ruta, accede al controlador haciendo click [aquí]
+Para ver el codigo de esta ruta, accede al controlador haciendo click  [aquí](https://github.com/SergioGallego/opendata_sgallego/blob/main/FontsSergioApi/app/Http/Controllers/FontController.php)
 
 <table role="table">
 <tbody><tr><th colspan="3">
